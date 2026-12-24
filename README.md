@@ -27,6 +27,8 @@ Pull requests / captures are welcome.
 * **WATTrouter ECO** – regulator WRE 01/06/14 + current sensing module WT 02/10 (by SOLAR controls)
 * **Raspberry Pi** (any model, or any Linux machine) with Python 3 and `pyserial`, connected with a **USB cable**
   to the WATTrouter (it shows up as `/dev/ttyUSB0`, FTDI FT232R)
+* **USB cable A–B** (the common "printer" cable) – the WATTrouter has a USB-B socket
+* Longer distance: an **active USB extension cable** – tested with ~15 m, works reliably
 * Home Assistant reads the script over SSH (`command_line` sensor)
 
 ![Entities in Home Assistant](docs/ha-entities.png)

@@ -19,7 +19,7 @@
 <text x="725" y="125" text-anchor="middle" font-weight="bold" font-size="18">Raspberry Pi</text><text x="725" y="145" text-anchor="middle" font-size="13">(or any Linux box)</text>
 <text x="725" y="185" text-anchor="middle" font-size="13">/dev/ttyUSB0 – FTDI FT232R</text><text x="725" y="205" text-anchor="middle" font-size="13">38400 8N1</text>
 <text x="725" y="240" text-anchor="middle" font-size="13" font-family="DejaVu Sans Mono">wattrouter_read.py</text>
-<polyline points="500,268 560,268 560,190 610,190" fill="none" stroke="#455a64" stroke-width="5"/><text x="530" y="300" font-size="13" fill="#455a64">USB cable</text>
+<polyline points="500,268 560,268 560,190 610,190" fill="none" stroke="#455a64" stroke-width="5"/><text x="525" y="300" font-size="13" fill="#455a64">USB A–B cable</text><text x="525" y="318" font-size="12" fill="#455a64">(active ext. ~15 m OK)</text>
 <!-- HA -->
 <rect x="920" y="90" width="230" height="200" rx="10" fill="#fff3e0" stroke="#455a64" stroke-width="2.5"/>
 <text x="1035" y="125" text-anchor="middle" font-weight="bold" font-size="18">Home Assistant</text>
