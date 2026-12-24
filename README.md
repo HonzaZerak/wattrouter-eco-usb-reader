@@ -43,7 +43,6 @@ If WATTconfig (or VirtualHere) is using the port, the script returns `{"dostupny
 * [opentherm-boiler-esphome](https://github.com/HonzaZerak/opentherm-boiler-esphome) – OpenTherm gas boiler control (DIYLESS shield)
 * [gas-meter-pulse-counter-esphome](https://github.com/HonzaZerak/gas-meter-pulse-counter-esphome) – Gas meter pulse counter, reading stored in flash
 * [grundfos-upm3-pwm-monitor-esphome](https://github.com/HonzaZerak/grundfos-upm3-pwm-monitor-esphome) – Grundfos UPM3 circulation pump monitor (PWM feedback)
-* [well-level-modbus-esphome](https://github.com/HonzaZerak/well-level-modbus-esphome) – Well water level & volume (RS485 Modbus)
 * [robot-vacuum-door-servo-esphome](https://github.com/HonzaZerak/robot-vacuum-door-servo-esphome) – Servo door for a robot vacuum house
 * [electricity-meter-dlms-esphome](https://github.com/HonzaZerak/electricity-meter-dlms-esphome) – Smart electricity meter EG.D (DLMS RS485, RJ-12)
 * [tigo-taptap-usr-dr134-home-assistant](https://github.com/HonzaZerak/tigo-taptap-usr-dr134-home-assistant) – Tigo optimizers without cloud – USR-DR134 + TapTap
