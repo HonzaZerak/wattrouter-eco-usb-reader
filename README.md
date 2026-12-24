@@ -34,6 +34,15 @@ command_line:
 ```
 If WATTconfig (or VirtualHere) is using the port, the script returns `{"available": false}`.
 
+## Troubleshooting
+* `{"available": false, "reason": "port busy …"}` – WATTconfig (or a USB-over-IP tool such as VirtualHere) is using the port; release it.
+* `invalid response` – check the baud rate (38400) and that `/dev/ttyUSB0` is really the WATTrouter (FTDI FT232R).
+* Run the script by hand first: `python3 wattrouter_read.py`.
+
+## ⚠️ Safety & disclaimer
+* The script only sends the **read** request captured from WATTconfig – it never writes settings. Do not add other commands.
+* Not affiliated with SOLAR controls. "WATTrouter" is a trademark of its owner, used only to describe compatibility. **At your own risk.**
+
 ## More projects by ZetorX
 
 * [bosch-oven-dbus-esphome](https://github.com/HonzaZerak/bosch-oven-dbus-esphome) – Bosch Serie 8 oven without Home Connect – BSH D-Bus 2 decoded
