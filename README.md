@@ -8,7 +8,7 @@ the WATTrouter is plugged into).
 > ☕ **Like it? Support the project:** [ko-fi.com/honza26255](https://ko-fi.com/honza26255) ☕ – thank you!
 
 ![Entities in Home Assistant](docs/ha-entities.png)
-*What you get in Home Assistant – real entities from my installation (entity names in Czech).*
+*What you get in Home Assistant – real entities and values from my installation.*
 
 ## Protocol (sniffed with usbmon, read-only)
 * FTDI FT232R, **38400 8N1**
@@ -20,7 +20,7 @@ the WATTrouter is plugged into).
 ## Usage
 ```
 pip install pyserial
-python3 wattrouter_read.py   # → {"dostupny": true, "soucet_w": -1230}
+python3 wattrouter_read.py   # → {"available": true, "total_w": -1230}
 ```
 Home Assistant (example):
 ```yaml
@@ -28,11 +28,11 @@ command_line:
   - sensor:
       name: WATTrouter total power
       command: "ssh pi@<rpi-ip> /usr/local/bin/wattrouter_read.py"
-      value_template: "{{ value_json.soucet_w if value_json.dostupny else none }}"
+      value_template: "{{ value_json.total_w if value_json.available else none }}"
       unit_of_measurement: W
       scan_interval: 15
 ```
-If WATTconfig (or VirtualHere) is using the port, the script returns `{"dostupny": false}`.
+If WATTconfig (or VirtualHere) is using the port, the script returns `{"available": false}`.
 
 ## More projects by ZetorX
 
@@ -53,7 +53,3 @@ If WATTconfig (or VirtualHere) is using the port, the script returns `{"dostupny
 ## License
 
 MIT – see [LICENSE](LICENSE).
-
----
-### 🇨🇿 Česky
-Čtení WATTrouteru ECO přes USB (jen čtecí dotaz z WATTconfigu) – součet výkonu do Home Assistantu.
