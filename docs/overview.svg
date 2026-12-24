@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="430" viewBox="0 0 1180 430" font-family="DejaVu Sans, Arial">
+<rect width="1180" height="430" fill="#fff"/>
+<text x="590" y="38" text-anchor="middle" font-size="24" font-weight="bold">WATTrouter ECO → USB → Raspberry Pi → Home Assistant (read-only)</text>
+<!-- WT current module -->
+<rect x="30" y="90" width="170" height="200" rx="10" fill="#e3f2fd" stroke="#455a64" stroke-width="2.5"/>
+<text x="115" y="125" text-anchor="middle" font-weight="bold" font-size="16">Current sensing</text><text x="115" y="145" text-anchor="middle" font-weight="bold" font-size="16">module WT 02/10</text>
+<text x="115" y="180" text-anchor="middle" font-size="13">CTs on L1 / L2 / L3</text><text x="115" y="200" text-anchor="middle" font-size="13">(main supply)</text>
+<rect x="45" y="250" width="140" height="26" fill="#43a047"/><text x="115" y="268" text-anchor="middle" font-size="12" fill="#fff">GND I_L1 I_L2 I_L3</text>
+<!-- WRE -->
+<rect x="260" y="70" width="260" height="240" rx="10" fill="#e3f2fd" stroke="#455a64" stroke-width="2.5"/>
+<text x="390" y="104" text-anchor="middle" font-weight="bold" font-size="20">WATTrouter ECO</text><text x="390" y="124" text-anchor="middle" font-size="13">regulator WRE 01/06/14</text>
+<rect x="285" y="140" width="90" height="50" fill="#b3e5fc" stroke="#455a64"/><text x="330" y="170" text-anchor="middle" font-size="12">display</text>
+<text x="395" y="155" font-size="12">SSR1–4 outputs</text><text x="395" y="173" font-size="12">Relay 1–2</text><text x="395" y="191" font-size="12">(boiler, heaters…)</text>
+<rect x="275" y="255" width="140" height="26" fill="#43a047"/><text x="345" y="273" text-anchor="middle" font-size="12" fill="#fff">GND I_L1 I_L2 I_L3</text>
+<rect x="440" y="250" width="60" height="36" rx="4" fill="#90a4ae" stroke="#37474f"/><text x="470" y="273" text-anchor="middle" font-size="12">USB</text>
+<polyline points="185,263 230,263 230,268 275,268" fill="none" stroke="#2e7d32" stroke-width="4"/>
+<!-- RPi -->
+<rect x="610" y="90" width="230" height="200" rx="10" fill="#e8f5e9" stroke="#455a64" stroke-width="2.5"/>
+<text x="725" y="125" text-anchor="middle" font-weight="bold" font-size="18">Raspberry Pi</text><text x="725" y="145" text-anchor="middle" font-size="13">(or any Linux box)</text>
+<text x="725" y="185" text-anchor="middle" font-size="13">/dev/ttyUSB0 – FTDI FT232R</text><text x="725" y="205" text-anchor="middle" font-size="13">38400 8N1</text>
+<text x="725" y="240" text-anchor="middle" font-size="13" font-family="DejaVu Sans Mono">wattrouter_read.py</text>
+<polyline points="500,268 560,268 560,190 610,190" fill="none" stroke="#455a64" stroke-width="5"/><text x="530" y="300" font-size="13" fill="#455a64">USB cable</text>
+<!-- HA -->
+<rect x="920" y="90" width="230" height="200" rx="10" fill="#fff3e0" stroke="#455a64" stroke-width="2.5"/>
+<text x="1035" y="125" text-anchor="middle" font-weight="bold" font-size="18">Home Assistant</text>
+<text x="1035" y="165" text-anchor="middle" font-size="13">command_line sensor</text><text x="1035" y="185" text-anchor="middle" font-size="13">(every 15 s over SSH)</text>
+<text x="1035" y="225" text-anchor="middle" font-size="13">WATTrouter total power</text>
+<polyline points="840,190 920,190" fill="none" stroke="#1565c0" stroke-width="4"/><polygon points="910,182 920,190 910,198" fill="#1565c0"/>
+<text x="880" y="180" text-anchor="middle" font-size="12" fill="#1565c0">JSON</text>
+<text x="30" y="370" font-size="15" fill="#2e7d32">Only the read request captured from WATTconfig is sent – nothing is ever written to the WATTrouter.</text>
+<text x="30" y="395" font-size="15" fill="#555">WATTconfig and the script cannot use the USB port at the same time.</text>
+</svg>

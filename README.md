@@ -7,6 +7,28 @@ the WATTrouter is plugged into).
 
 > ☕ **Like it? Support the project:** [ko-fi.com/honza26255](https://ko-fi.com/honza26255) ☕ – thank you!
 
+![Overview](docs/overview.png)
+
+## What you can see in Home Assistant
+**Available now (decoded):**
+* **Total power L1 + L2 + L3** in W, measured by the WATTrouter's current sensors on the main supply
+  (+ = export to the grid / surplus, − = import from the grid), updated every 15 s
+* **Availability** – `available: false` + reason when the port is busy (WATTconfig) or unplugged
+
+**In the data, but not decoded yet** (WATTconfig shows these, so they are in the read blocks it polls):
+* power of the individual phases L1 / L2 / L3
+* state and power of the outputs (SSR1–4, Relay 1–2) – e.g. how much goes into the boiler right now
+* energy counters of the outputs (daily / total)
+
+The decoding needs a sunny day with surplus (outputs switching) to match the bytes against WATTconfig.
+Pull requests / captures are welcome.
+
+## Hardware used
+* **WATTrouter ECO** – regulator WRE 01/06/14 + current sensing module WT 02/10 (by SOLAR controls)
+* **Raspberry Pi** (any model, or any Linux machine) with Python 3 and `pyserial`, connected with a **USB cable**
+  to the WATTrouter (it shows up as `/dev/ttyUSB0`, FTDI FT232R)
+* Home Assistant reads the script over SSH (`command_line` sensor)
+
 ![Entities in Home Assistant](docs/ha-entities.png)
 *What you get in Home Assistant – real entities and values from my installation.*
 
