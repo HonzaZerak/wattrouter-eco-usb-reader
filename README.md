@@ -7,6 +7,9 @@ the WATTrouter is plugged into).
 
 > ☕ **Like it? Support the project:** [ko-fi.com/honza26255](https://ko-fi.com/honza26255) ☕ – thank you!
 
+![Entities in Home Assistant](docs/ha-entities.png)
+*What you get in Home Assistant – real entities from my installation (entity names in Czech).*
+
 ## Protocol (sniffed with usbmon, read-only)
 * FTDI FT232R, **38400 8N1**
 * Read request: `f1 <len> 00 <addr…> 00 10 <crc16>` – the main status block is `f1 fa 00 80 07 00 10 27 61` (250 bytes)
@@ -42,7 +45,7 @@ If WATTconfig (or VirtualHere) is using the port, the script returns `{"dostupny
 * [grundfos-upm3-pwm-monitor-esphome](https://github.com/HonzaZerak/grundfos-upm3-pwm-monitor-esphome) – Grundfos UPM3 circulation pump monitor (PWM feedback)
 * [well-level-modbus-esphome](https://github.com/HonzaZerak/well-level-modbus-esphome) – Well water level & volume (RS485 Modbus)
 * [robot-vacuum-door-servo-esphome](https://github.com/HonzaZerak/robot-vacuum-door-servo-esphome) – Servo door for a robot vacuum house
-* [electricity-water-meter-esphome](https://github.com/HonzaZerak/electricity-water-meter-esphome) – Smart electricity meter (DLMS RS485) + water meter
+* [electricity-meter-dlms-esphome](https://github.com/HonzaZerak/electricity-meter-dlms-esphome) – Smart electricity meter EG.D (DLMS RS485, RJ-12)
 * [tigo-taptap-usr-dr134-home-assistant](https://github.com/HonzaZerak/tigo-taptap-usr-dr134-home-assistant) – Tigo optimizers without cloud – USR-DR134 + TapTap
 
 ## Author
