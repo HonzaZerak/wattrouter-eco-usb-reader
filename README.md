@@ -31,6 +31,13 @@ Pull requests / captures are welcome.
 * Longer distance: an **active USB extension cable** – tested with ~15 m, works reliably
 * Home Assistant reads the script over SSH (`command_line` sensor)
 
+| Raspberry Pi | USB A–B cable |
+|---|---|
+| <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Raspberry_Pi_4_Model_B_-_Side.jpg/500px-Raspberry_Pi_4_Model_B_-_Side.jpg" width="320"> | <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/USB_A_%26_B_cable.agr.jpg/500px-USB_A_%26_B_cable.agr.jpg" width="320"> |
+| *Raspberry Pi 4 – photo © [Laserlicht](https://commons.wikimedia.org/wiki/File:Raspberry_Pi_4_Model_B_-_Side.jpg), CC BY-SA 4.0* | *USB A (left) and B plug – photo © [ArnoldReinhold](https://commons.wikimedia.org/wiki/File:USB_A_%26_B_cable.agr.jpg), CC BY-SA 4.0* |
+
+The WATTrouter ECO itself: see the product page at [solarcontrols.cz](https://www.solarcontrols.cz/).
+
 ![Entities in Home Assistant](docs/ha-entities.png)
 *What you get in Home Assistant – real entities and values from my installation.*
 
