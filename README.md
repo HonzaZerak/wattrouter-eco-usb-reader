@@ -38,7 +38,8 @@ If WATTconfig (or VirtualHere) is using the port, the script returns `{"dostupny
 * [aeg-dryer-macs-esphome](https://github.com/HonzaZerak/aeg-dryer-macs-esphome) – AEG/Electrolux heat-pump dryer – MACS bus
 * [acer-projector-rs232-esphome](https://github.com/HonzaZerak/acer-projector-rs232-esphome) – Acer projector – RS232 control & lamp hours
 * [opentherm-boiler-esphome](https://github.com/HonzaZerak/opentherm-boiler-esphome) – OpenTherm gas boiler control (DIYLESS shield)
-* [gas-meter-pump-monitor-esphome](https://github.com/HonzaZerak/gas-meter-pump-monitor-esphome) – Gas meter counter in flash + Grundfos UPM3 pump monitor
+* [gas-meter-pulse-counter-esphome](https://github.com/HonzaZerak/gas-meter-pulse-counter-esphome) – Gas meter pulse counter, reading stored in flash
+* [grundfos-upm3-pwm-monitor-esphome](https://github.com/HonzaZerak/grundfos-upm3-pwm-monitor-esphome) – Grundfos UPM3 circulation pump monitor (PWM feedback)
 * [tigo-rs485-sniffer-esphome](https://github.com/HonzaZerak/tigo-rs485-sniffer-esphome) – Tigo CCA/TAP RS485 sniffer + TCP bridge
 * [well-level-modbus-esphome](https://github.com/HonzaZerak/well-level-modbus-esphome) – Well water level & volume (RS485 Modbus)
 * [robot-vacuum-door-servo-esphome](https://github.com/HonzaZerak/robot-vacuum-door-servo-esphome) – Servo door for a robot vacuum house
