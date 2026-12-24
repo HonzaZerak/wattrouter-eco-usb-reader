@@ -42,6 +42,7 @@ If WATTconfig (or VirtualHere) is using the port, the script returns `{"dostupny
 * [tigo-rs485-sniffer-esphome](https://github.com/HonzaZerak/tigo-rs485-sniffer-esphome) – Tigo CCA/TAP RS485 sniffer + TCP bridge
 * [well-level-modbus-esphome](https://github.com/HonzaZerak/well-level-modbus-esphome) – Well water level & volume (RS485 Modbus)
 * [robot-vacuum-door-servo-esphome](https://github.com/HonzaZerak/robot-vacuum-door-servo-esphome) – Servo door for a robot vacuum house
+* [electricity-water-meter-esphome](https://github.com/HonzaZerak/electricity-water-meter-esphome) – Smart electricity meter (DLMS RS485) + water meter
 
 ## Author
 
