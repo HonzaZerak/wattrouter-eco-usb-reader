@@ -39,7 +39,22 @@ Pull requests / captures are welcome.
 The WATTrouter ECO itself: see the product page at [solarcontrols.cz](https://www.solarcontrols.cz/).
 
 ![Entities in Home Assistant](docs/ha-entities.png)
-*What you get in Home Assistant – real entities and values from my installation.*
+*What you get in Home Assistant – the real entity from my installation, shown with example values.*
+
+### What the values mean
+| Value | Meaning |
+|---|---|
+| **WATTrouter total power** (W) | Sum of the power on all three phases L1 + L2 + L3 at the house supply, measured by the WATTrouter's current sensors. Resolution 10 W, updated every 15 s. |
+| **+1,850 W** (positive) | **Surplus** – the house sends 1.85 kW to the grid. This is the power the WATTrouter can push into the boiler / heaters. |
+| **−2,300 W** (negative) | **Import** – the house takes 2.3 kW from the grid (no or too little solar power). |
+| **0 W** | Balanced – nothing flows to or from the grid (e.g. a home battery covers the consumption, or the WATTrouter already uses all the surplus). |
+| **Available (attribute)** `Yes` / `No` | `No` = the script could not read the WATTrouter: the USB port is used by WATTconfig, or the cable is unplugged. The reason is in the `reason` attribute and the sensor shows *unavailable*. |
+
+Script output (JSON) behind the sensor:
+```json
+{"available": true, "total_w": 1850}
+{"available": false, "reason": "port busy (WATTconfig) or unplugged"}
+```
 
 ## Protocol (sniffed with usbmon, read-only)
 * FTDI FT232R, **38400 8N1**
