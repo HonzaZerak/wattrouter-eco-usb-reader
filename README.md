@@ -89,7 +89,7 @@ If WATTconfig (or VirtualHere) is using the port, the script returns `{"availabl
 * The script only sends the **read** request captured from WATTconfig – it never writes settings. Do not add other commands.
 * Not affiliated with SOLAR controls. "WATTrouter" is a trademark of its owner, used only to describe compatibility. **At your own risk.**
 
-## More projects by ZetorX
+## More projects by OLAF
 
 * [bosch-oven-dbus-esphome](https://github.com/HonzaZerak/bosch-oven-dbus-esphome) – Bosch Serie 8 oven without Home Connect – BSH D-Bus 2 decoded
 * [samsung-washer-ww90ta-esphome](https://github.com/HonzaZerak/samsung-washer-ww90ta-esphome) – Samsung WW90TA washer – panel line sniffer
@@ -102,10 +102,11 @@ If WATTconfig (or VirtualHere) is using the port, the script returns `{"availabl
 * [tigo-taptap-usr-dr134-home-assistant](https://github.com/HonzaZerak/tigo-taptap-usr-dr134-home-assistant) – Tigo optimizers without cloud – USR-DR134 + TapTap
 * [tapo-c200-unbrick-uart-recovery](https://github.com/HonzaZerak/tapo-c200-unbrick-uart-recovery) – Tapo C200 v1 unbrick – UART console + hidden Ethernet recovery
 * [solax-ev-charger-solar-home-assistant](https://github.com/HonzaZerak/solax-ev-charger-solar-home-assistant) – SolaX X3-HAC EV charger – smart solar & off-peak charging (blueprints)
+* [home-assistant-voice-pe-custom-wake-word](https://github.com/HonzaZerak/home-assistant-voice-pe-custom-wake-word) – Voice PE – train your own wake word (Home Assistant add-on)
 
 ## Author
 
-**ZetorX** – ☕ [ko-fi.com/honza26255](https://ko-fi.com/honza26255)
+**OLAF** – ☕ [ko-fi.com/honza26255](https://ko-fi.com/honza26255)
 
 ## License
 
